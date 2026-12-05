@@ -1,6 +1,6 @@
-# Sources — v3 entry (42 stories, 4 December 2026)
+# Sources — v5 entry (42 stories, 4 December 2026)
 
-Every story below was reported 2–4 December 2026 by the named outlet. Stories 1–36 are the v2 set, unchanged in fact; stories 37–42 were added for v3 and verified from the named outlets in December 2026 news roundups. Headlines in `entry.png` are short paraphrases; no story, date or number was invented. Where a figure comes from a claim that was itself reported as unverified (Hormuz tankers), the image says so.
+Same 42 stories as v4, with exactly the same facts, dates, numbers and sources — nothing was added, dropped or changed. Only the pictures changed: v5 fills in the two hero scenes (denser skyline, moon and flag on the Senate scene; rayed sun, clouds, birds, hills and a signal post on the train scene) and gives every story card its own small pixel scene matched to the story instead of a lone glyph. Headlines in `entry.png` are short paraphrases; no story, date or number was invented. Where a figure comes from a claim that was itself reported as unverified (Hormuz tankers), the image says so.
 
 ## Europe (8)
 
@@ -67,9 +67,10 @@ Every story below was reported 2–4 December 2026 by the named outlet. Stories 
 
 ## Verification notes
 
-- v1's 7 stories are all retained (Nvidia, Kim, Gaza force, IRIS-T, Rubio, El Niño, oil).
+- Same 42 stories as v3 and v4, facts unchanged. No story was dropped.
 - Items 5, 6, 14, 21, 38 were verified through named-outlet roundups rather than the outlet's own article page; the outlet named is the one the roundup attributed the story to. Nothing in the image depends on a single anonymous social-media post.
 - The Hormuz tanker figure is an IRGC claim reported by Reuters as unverified; the image labels it "IRGC claim unverified".
 - The Mauritania shipwreck is dated 2 Dec (UN News) and is labelled as such on the image and in the date-check card.
 - Date counts for the timeline: 2 Dec — 1 story; 3 Dec — 12 stories; 4 Dec — 29 stories; total 42.
 - No UTC times of day are shown: only dates, because the sources used give dates, not verified times of day. The footer says "first reported 2–4 December 2026 (UTC)".
+- Grid-card chips read "DATE • FIGURE • SOURCE" (figure before source, so nothing important is ever cut by truncation); the figures are the same as v3's chips.

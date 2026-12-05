@@ -13,11 +13,13 @@ PNG summarising 4 December 2026 world news and writes it to
 
 The image is a newspaper front page with **42 verified stories**,
 reported 2–4 December 2026, grouped by region across all six
-continents, with three lead cards, stat boxes, a schematic world-map
-strip, a date timeline and a date-check card. Every story is dated and
-sourced; see `SOURCES.md` for the full list with sources. Where a
-figure comes from a claim reported as unverified (Hormuz tankers),
-the image says so.
+continents: two big lead cards with hand-drawn pixel-art scenes (the
+US Senate grilling Nvidia's chief over chips reaching China; Kim Jong
+Un's train home from China), a grid of 42 story cards whose strips
+are each a small pixel scene matched to the story, a date-check strip
+and a navy footer. Every story is dated and sourced; see `SOURCES.md`
+for the full list with sources. Where a figure comes from a claim
+reported as unverified (Hormuz tankers), the image says so.
 
 ## Run it
 
@@ -26,8 +28,8 @@ python3 main.py
 ```
 
 Two runs produce byte-identical output (verified locally:
-234,586 bytes, 1024×1024, SHA256
-`bfe93b794d697765a583f9440dec55deb3298c35d16f196ec4ff3748269de383`).
+138,048 bytes, 1024×1024, SHA256
+`6662ef9f3e5803be17f9841fae03cf5a7060b00107728fcbd5edf3e75a50b0ac`).
 
 ## License
 
