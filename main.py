@@ -550,7 +550,8 @@ def build():
            "UA.NEWS, Philstar, MercoPress, SMH - 3-4 Dec 2026.",
            font=SANS(11), fill=MUTED)
     d.text((16, fy + 16),
-           "Full list: SOURCES.md. No photos. No logos. No invented stories.",
+           "Full list: SOURCES.md. All 36 stories date-checked 2-4 Dec 2026. "
+           "No photos. No logos. No invented stories.",
            font=SANS_B(11), fill=NAVY)
     return img
 
