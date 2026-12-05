@@ -10,7 +10,7 @@ Entry for the make.fun bounty
 
 ## What it does
 
-`main.py` (Python 3.13, standard library + Pillow only, no network,
+`main.py` (Python 3.13, standard library only — no Pillow, no network,
 no timestamps, no randomness) deterministically draws one 1024×1024
 PNG summarising 4 December 2026 world news and writes it to
 `/output/entry.png` (and `entry.png` next to the script when run locally).
@@ -32,8 +32,8 @@ python3 main.py
 ```
 
 Two runs produce byte-identical output (verified locally:
-138,048 bytes, 1024×1024, SHA256
-`6662ef9f3e5803be17f9841fae03cf5a7060b00107728fcbd5edf3e75a50b0ac`).
+42,480 bytes, 1024×1024, SHA256
+`4ae105b24b8c5d12cb37f5a8d4bc0216ba18822bc34ba44dd997f3cfd0046f36`).
 
 ## License
 
