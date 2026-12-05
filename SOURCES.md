@@ -3,7 +3,7 @@
 Every story below was reported 2–4 December 2026 by the named outlet.
 Stories 1–36 are the v2 set, unchanged in fact; stories 37–42 were
 added for v3 and verified from the named outlets in December 2026
-news roundups. Headlines in `entry_v3.png` are short paraphrases; no
+news roundups. Headlines in `entry.png` are short paraphrases; no
 story, date or number was invented. Where a figure comes from a claim
 that was itself reported as unverified (Hormuz tankers), the image
 says so.

@@ -148,18 +148,18 @@ STORIES = [
     ("AF", "drone", "UN condemns Sudan guesthouse strike",
      "Attack hit a humanitarian site, 3 Dec.",
      "AFRICA • 3 DEC • UN NEWS • CONDEMNED"),
-    ("OC", "heat", "Sydney's first big heatwave hits 41.7\u00b0C",
+    ("OC", "heat", "Sydney's first big heatwave hits 41.7°C",
      "Total fire bans as airport records the peak.",
-     "OCEANIA • 4 DEC • SMH • 41.7\u00b0C"),
+     "OCEANIA • 4 DEC • SMH • 41.7°C"),
     ("OC", "tag", "Woolworths: fake discounts misled",
      "Australian court finds shoppers were misled.",
      "OCEANIA • 4 DEC • COURT • MISLED"),
-    ("CM", "sun", "Strongest El Ni\u00f1o on record to 2027",
+    ("CM", "sun", "Strongest El Niño on record to 2027",
      "WMO: strongest since 1950, near-100% to March.",
-     "CLIMATE • 3 DEC • WMO • +3.6\u00b0C"),
-    ("CM", "thermo", "November first month past 2\u00b0C",
-     "Copernicus: +2.05\u00b0C above pre-industrial.",
-     "CLIMATE • 3 DEC • COPERNICUS • +2.05\u00b0C"),
+     "CLIMATE • 3 DEC • WMO • +3.6°C"),
+    ("CM", "thermo", "November first month past 2°C",
+     "Copernicus: +2.05°C above pre-industrial.",
+     "CLIMATE • 3 DEC • COPERNICUS • +2.05°C"),
     ("CM", "barrel", "Oil falls about $2 as US supply rises",
      "Brent $92.94, WTI $84.36 on 3 Dec.",
      "MARKETS • 3 DEC • REUTERS • BRENT $92.94"),
@@ -211,9 +211,9 @@ def wrap(draw, text, fnt, max_w):
 def trunc(draw, text, fnt, max_w):
     if draw.textlength(text, font=fnt) <= max_w:
         return text
-    while text and draw.textlength(text + "\u2026", font=fnt) > max_w:
+    while text and draw.textlength(text + "…", font=fnt) > max_w:
         text = text[:-1]
-    return text + "\u2026"
+    return text + "…"
 
 
 # ---- Pillow-drawn mini-scenes, each in a 44x44 box ----
@@ -456,8 +456,6 @@ def i_drone(d, x, y, s, c):
 
 def i_heat(d, x, y, s, c):
     d.ellipse([x + 8, y + 6, x + 24, y + 22], fill=(230, 126, 34))
-    for a in range(8):
-        pass
     d.rectangle([x + 30, y + 8, x + 36, y + 32], outline=c, width=3)
     d.ellipse([x + 27, y + 30, x + 39, y + 40], fill=c)
     d.rectangle([x + 31, y + 26, x + 35, y + 32], fill=(180, 35, 24))
@@ -610,7 +608,7 @@ def draw_lead(d, x, y, w, h, story):
 
 # ---- stat boxes ----
 STATS = [("42", "STORIES"), ("7", "REGIONS"), ("13", "KILLED IN KYIV"),
-         ("500", "TROOPS TO GAZA"), ("+3.6\u00b0C", "EL NI\u00d1O"),
+         ("500", "TROOPS TO GAZA"), ("+3.6°C", "EL NIÑO"),
          ("$92.94", "BRENT CRUDE")]
 
 
@@ -699,14 +697,14 @@ def draw_datecheck(d, y0, y1):
            font=SANS(10), fill=INK)
     d.text((30, y0 + 34),
            "HORMUZ TANKER HITS ARE AN IRGC CLAIM, REPORTED UNVERIFIED. "
-           "EL NI\u00d1O AND NOVEMBER 2\u00b0C ARE 3 DEC REPORTS.",
+           "EL NIÑO AND NOVEMBER 2°C ARE 3 DEC REPORTS.",
            font=SANS(10), fill=INK)
 
 
 # ---- the day in three dates (no invented times: dates only) ----
 DATE_BLOCKS = [
     ("2 DEC", "1 STORY", "MAURITANIA SHIPWRECK"),
-    ("3 DEC", "12 STORIES", "GAZA FORCE • HORMUZ • EL NI\u00d1O"),
+    ("3 DEC", "12 STORIES", "GAZA FORCE • HORMUZ • EL NIÑO"),
     ("4 DEC", "29 STORIES", "KIM RETURNS • RBI HIKE • PAYROLLS -6,000"),
 ]
 
